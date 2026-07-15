@@ -54,10 +54,23 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const name = document.getElementById('userName').value.trim();
             const email = document.getElementById('userEmail').value.trim();
+            const phone = document.getElementById('userPhone').value.trim();
             const message = document.getElementById('userMessage').value.trim();
 
-            if (name === "" || email === "" || message === "") {
+            if (name === "" || email === "" || phone === "" || message === "") {
                 alert("Please fill in all required fields!");
+                return;
+            }
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert("Please enter a valid email address!");
+                return;
+            }
+
+            const phoneRegex = /^[0-9]+$/;
+            if (!phoneRegex.test(phone)) {
+                alert("Phone number must contain only digits!");
                 return;
             }
 

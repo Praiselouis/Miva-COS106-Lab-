@@ -4,46 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me</title>
-     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
     <header>
         <nav>
-           <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../about/about.html">About Me</a></li>
-        <li><a href="../projects/project.html">Projects</a></li>
-        <li><a href="../planner/planner.html">Academic Planner</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about/about.html">About Me</a></li>
+                <li><a href="../projects/project.html">Projects</a></li>
+                <li><a href="../planner/planner.html">Academic Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
-        </header>
-        <main>
-            <section id="contact-page"></section>
+    </header>
+
+    <main>
+        <section id="contact-page">
             <h1>Let's connect here:</h1>
-            <label for="userName">Name:</label>
-          <input type="text" id="userName">
+            
+            <form id="contactForm">
+                <label for="userName">Name:</label>
+                <input type="text" id="userName" required>
 
-          <label for="userEmail">Email Address:</label>
-          <input type="email" id="userEmail" required>
+                <label for="userEmail">Email Address:</label>
+                <input type="email" id="userEmail" required>
 
-          <label for="UserPhoneno">Phone Number:</label>
-          <input type="tel" id="UserPhone">
+                <label for="userPhone">Phone Number:</label>
+                <input type="tel" id="userPhone" required>
 
-          <label for="UserMessage">Message:</label>
-          <textarea id="UsersMessage" row="10" column:="10"></textarea>
+                <label for="userMessage">Message:</label>
+                <textarea id="userMessage" rows="10" cols="10" required></textarea>
 
-          <button type="submit">Submit</button>
+                <button type="submit">Submit</button>
+            </form>
 
             <h2 class="social-heading">Or find me online:</h2>
-<ul>
-    <li><a href="mailto:praiselouis111@gmail.com">Email</a></li>
-    <li><a href="https://github.com/Praiselouis" target="_blank">GitHub</a></li>
-</ul>
-        </main>
-         <footer>
-        <p>&copy;  My Portfolio.</p>
-        </footer>
+            <ul>
+                <li><a href="mailto:praiselouis111@gmail.com">Email</a></li>
+                <li><a href="https://github.com/Praiselouis" target="_blank">GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; My Portfolio.</p>
+    </footer>
+
     <script src="../script.js"></script>
 </body>
 </html>
